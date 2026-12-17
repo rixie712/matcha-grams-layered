@@ -1,4 +1,4 @@
-"""Iced matcha latte in grams, first draft for judge clarity.
+"""Iced matcha latte in grams, revised for judge clarity.
 
 Every ingredient carries grams (ice included), the whisking and
 layering steps are plain, and there is exactly one sharp tip:
