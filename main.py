@@ -21,6 +21,7 @@ Tip: keep matcha-to-water at 1:10; thicker clumps, thinner tastes watery."""
 
 
 def main() -> None:
+    assert "1:10" in RECIPE, "the ratio tip must survive edits"
     assert len(RECIPE) <= 500, len(RECIPE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
